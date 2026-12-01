@@ -1,7 +1,7 @@
 {
   "name": "Remie Mghames",
   "short_name": "Remie",
-  "description": "Daily money in and money out",
+  "description": "Bookings and money, in one place",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
